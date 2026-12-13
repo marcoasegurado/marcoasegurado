@@ -11,12 +11,49 @@
 
 <hr>
 
+<div align="center">
+  <img src="assets/profile.jpg" width="180" alt="Marco Eduardo Aseguardo" style="border-radius: 50%;" />
+  <h3>Marco Eduardo Aseguardo</h3>
+  <p><strong>BS Information Technology</strong> · New Era University</p>
+</div>
+
+<hr>
+
 ### 👋 About
+
+I am **Marco Eduardo Aseguardo**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
 
 - 🎓 IT student at **New Era University**, Quezon City
 - 🚀 Building **NEUron** (grade monitoring for NEU students) and **Slotly**
 - 🌱 Currently learning **Cloudflare Workers + Hono**
 - 🎧 Off the clock: K-pop and clean UI design
+
+<hr>
+
+### 🎓 Education
+
+| Program | Institution | Year |
+| :--- | :--- | :--- |
+| **BS Information Technology** | New Era University | 2021 – Present |
+
+<hr>
+
+### 📜 Certifications
+
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-ai-foundations-associate/pexam_1Z0-1122-23)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-data-management-2023-certified-foundations-associate/pexam_1Z0-1105-23)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-certified-foundations-associate/pexam_1Z0-1085-23)
+- [SQL and Relational Databases 101](https://cognitiveclass.ai/courses/relational-database-101)
+
+<hr>
+
+### 🧰 Skill Sets
+
+| Category | Skills |
+| :--- | :--- |
+| **Programming** | Java, JavaScript |
+| **Databases** | IBM DB2 Cloud |
+| **Tools** | Lucidchart, Jaspersoft Studio, Eclipse, HTML |
 
 <hr>
 
@@ -77,6 +114,13 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=ff6ec7&center=true&vCenter=true&width=500&lines=I+love+Kang+Haerin" alt="I love Kang Haerin" />
 </div>
+
+<hr>
+
+### 📬 You may reach me at
+
+- **LinkedIn:** [linkedin.com/in/marcoasegurado](https://www.linkedin.com/in/marcoasegurado)
+- **Email:** [marcoasegurado@gmail.com](mailto:marcoasegurado@gmail.com)
 
 <hr>
 
