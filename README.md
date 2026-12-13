@@ -16,10 +16,10 @@ I am **Marco Eduardo Asegurado**, with a flair for coding and database managemen
 
 ## Certifications
 
-- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-ai-foundations-associate/pexam_1Z0-1122-23)
-- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-data-management-2023-certified-foundations-associate/pexam_1Z0-1105-23)
-- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://education.oracle.com/oracle-cloud-infrastructure-2023-certified-foundations-associate/pexam_1Z0-1085-23)
-- [SQL and Relational Databases 101](https://cognitiveclass.ai/courses/relational-database-101)
+- [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=20D5CB77967612ABFEF7CF4E7596C59317953070C9DB2573E02D1CE2EED1B836)
+- [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=49431463FD88F183A42AEBD765AF233DFEE5C4FD52C1067A93A6AFD396A19286)
+- [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=A4BDAE03ABFF1EB576A7120B413DBBDA7B927E2C3E0383972BA8202A9DD9C33A)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/8f3d2eb6ac98425ca1a232896d89bc28)
 
 ## Skill sets
 
@@ -32,4 +32,4 @@ I am **Marco Eduardo Asegurado**, with a flair for coding and database managemen
 ## You may reach me at
 
 - **LinkedIn:** [linkedin.com/in/marcoasegurado](https://www.linkedin.com/in/marcoasegurado)
-- **Email:** [marcoasegurado@gmail.com](mailto:marcoasegurado@gmail.com)
+- **Email:** [aseguradomarco842@gmail.com](mailto:aseguradomarco842@gmail.com)
