@@ -25,9 +25,12 @@ I am **Marco Eduardo Asegurado**, with a flair for coding and database managemen
 
 | Category | Skills |
 | :--- | :--- |
-| **Programming** | Java, JavaScript |
-| **Databases** | IBM DB2 Cloud |
-| **Tools** | Lucidchart, Jaspersoft Studio, Eclipse, HTML |
+| **Languages** | TypeScript, JavaScript, Java, SQL, HTML, CSS |
+| **Frontend** | React, React Native (Expo), Vite, React Router, Tailwind CSS |
+| **Backend & Cloud** | Node.js, Hono, Cloudflare Workers, Supabase |
+| **Databases** | Cloudflare D1, Supabase (PostgreSQL), IBM DB2 Cloud |
+| **Testing** | Vitest, Testing Library, jest-axe |
+| **Tools** | Git, GitHub Actions, Wrangler, Vercel, Figma, Lucidchart, Jaspersoft Studio, Eclipse |
 
 ## You may reach me at
 
