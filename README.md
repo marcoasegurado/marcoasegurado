@@ -12,7 +12,7 @@ I am **Marco Eduardo Asegurado**, with a flair for coding and database managemen
 
 | Program | School | Year |
 | :--- | :--- | :--- |
-| **BS Information Technology** | New Era University | 2021 – Present |
+| **BS Information Technology** | New Era University | 2025 – Present |
 
 ## Certifications
 
