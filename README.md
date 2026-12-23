@@ -1,9 +1,5 @@
 # Hi, I'm Marco Eduardo Asegurado 👋
 
-<p align="center">
-  <img src="assets/profile.jpg" alt="Marco Eduardo Asegurado" width="200" />
-</p>
-
 ## About me
 
 I am **Marco Eduardo Asegurado**, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
